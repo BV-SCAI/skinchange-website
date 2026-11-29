@@ -142,7 +142,7 @@ export const faqCategories: FaqCategory[] = [
       da: [
         {
           question: 'Hvad koster en online hudlægekonsultation?',
-          answer: "En konsultation koster 298 DKK (€40). Prisen dækker én hudlidelse og inkluderer lægens vurdering, diagnose, behandlingsplan og evt. recept. Når du indsender sagen i appen, reserveres beløbet på dit betalingskort. Beløbet trækkes først, når lægerne har godkendt vurderingen. Der er intet abonnement og ingen automatisk fornyelse. Et nyt, andet hudproblem koster en ny konsultation. Kan sagen ikke vurderes, frigives reservationen, og du betaler ikke noget."
+          answer: "En konsultation koster 298 DKK. Prisen dækker én hudlidelse og inkluderer lægens vurdering, diagnose, behandlingsplan og evt. recept. Når du indsender sagen i appen, reserveres beløbet på dit betalingskort. Beløbet trækkes først, når lægerne har godkendt vurderingen. Der er intet abonnement og ingen automatisk fornyelse. Et nyt, andet hudproblem koster en ny konsultation. Kan sagen ikke vurderes, frigives reservationen, og du betaler ikke noget."
         },
         {
           question: 'Hvornår betaler jeg?',
@@ -150,7 +150,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'Er SKIND dækket af sygesikringen?',
-          answer: 'Nej, SKIND er en privat sundhedstjeneste og dækkes ikke af den offentlige sygesikring. Prisen er 298 DKK (€40) pr. konsultation, og du betaler direkte i appen. Du får en kvittering i appen, som du kan bruge, hvis din private sundhedsforsikring dækker online lægekonsultationer — spørg dit forsikringsselskab.'
+          answer: 'Nej, SKIND er en privat sundhedstjeneste og dækkes ikke af den offentlige sygesikring. Prisen er 298 DKK pr. konsultation, og du betaler direkte i appen. Du får en kvittering i appen, som du kan bruge, hvis din private sundhedsforsikring dækker online lægekonsultationer — spørg dit forsikringsselskab.'
         },
         {
           question: 'Kan jeg få pengene tilbage, hvis jeg fortryder?',
@@ -160,7 +160,7 @@ export const faqCategories: FaqCategory[] = [
       en: [
         {
           question: "How much does an online dermatology consultation cost?",
-          answer: "A consultation costs 298 DKK (€40). The price covers one skin condition and includes the doctor's assessment, diagnosis, treatment plan and a prescription if needed. When you submit your case in the app, the amount is reserved on your payment card. It is only charged once the doctors have approved the assessment. There is no subscription and no automatic renewal. A new, different skin problem requires a new consultation. If your case can't be assessed, the reservation is released and you pay nothing."
+          answer: "A consultation costs 298 DKK. The price covers one skin condition and includes the doctor's assessment, diagnosis, treatment plan and a prescription if needed. When you submit your case in the app, the amount is reserved on your payment card. It is only charged once the doctors have approved the assessment. There is no subscription and no automatic renewal. A new, different skin problem requires a new consultation. If your case can't be assessed, the reservation is released and you pay nothing."
         },
         {
           question: 'When do I pay?',
@@ -168,7 +168,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: "Is SKIND covered by the public health insurance?",
-          answer: "No, SKIND is a private health service and is not covered by the Danish public health insurance (sygesikringen). The price is 298 DKK (€40) per consultation, and you pay directly in the app. You receive a receipt in the app, which you can use if your private health insurance covers online medical consultations – check with your insurance company."
+          answer: "No, SKIND is a private health service and is not covered by the Danish public health insurance (sygesikringen). The price is 298 DKK per consultation, and you pay directly in the app. You receive a receipt in the app, which you can use if your private health insurance covers online medical consultations – check with your insurance company."
         },
         {
           question: "Can I get my money back if I change my mind?",

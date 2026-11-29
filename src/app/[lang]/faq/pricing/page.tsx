@@ -16,8 +16,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       ? 'Pris & Forsikring – SKIND Online Hudlæge'
       : 'Pricing & Insurance – SKIND Online Dermatologist',
     description: isDa
-      ? 'En SKIND konsultation koster 298 DKK (€40). Find ud af hvad der er inkluderet og om forsikringsdækning.'
-      : 'A SKIND consultation costs 298 DKK (€40). Find out what is included and about insurance coverage.',
+      ? 'En SKIND konsultation koster 298 DKK. Find ud af hvad der er inkluderet og om forsikringsdækning.'
+      : 'A SKIND consultation costs 298 DKK. Find out what is included and about insurance coverage.',
     keywords: isDa
       ? 'online hudlæge pris, teledermatologi pris, 298 DKK hudlæge'
       : 'online dermatologist price, teledermatology cost, dermatology consultation fee',
