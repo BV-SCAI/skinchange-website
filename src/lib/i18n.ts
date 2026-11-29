@@ -21,7 +21,7 @@ export const translations = {
       cta: 'Hent Appen',
       mitid: 'MitID Verificeret',
       price: '298 DKK',
-      priceNote: '(€40) pr. konsultation',
+      priceNote: 'pr. konsultation',
     },
     stats: {
       cases: 'Behandlede sager',
@@ -169,7 +169,7 @@ William Nielsen Prisen`,
       cta: 'Get the App',
       mitid: 'MitID Verified',
       price: '298 DKK',
-      priceNote: '(€40) per consultation',
+      priceNote: 'per consultation',
     },
     stats: {
       cases: 'Cases handled',
