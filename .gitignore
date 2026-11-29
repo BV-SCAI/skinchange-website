@@ -58,3 +58,6 @@ TOOLS.md
 USER.md
 memory/
 dcp-affiliate/
+
+# Local rules for Claude (never commit)
+CLAUDE.md
