@@ -20,11 +20,11 @@ export async function generateMetadata({ params }: { params: { lang: Language } 
   const isDa = params.lang === 'da';
   return {
     title: isDa 
-      ? 'Online Hudlæge | Få Diagnose inden for 48 Timer | SKIND' 
-      : 'Online Dermatologist | Get Diagnosis Within 48 Hours | SKIND',
+      ? 'Online Hudlæge | Dermatologisk vurdering inden for 48 timer | SKIND' 
+      : 'Online Dermatologist | Dermatological Assessment Within 48 Hours | SKIND',
     description: isDa 
-      ? 'Certificerede dermatologer online. Få diagnose og behandlingsplan for akne, eksem, psoriasis og hudkræft, normalt inden 48 timer. Kun 298 kr. · MitID verificeret.'
-      : 'Certified dermatologists online. Get diagnosis and treatment plan for acne, eczema, psoriasis and skin cancer, usually within 48 hours. Only 298 DKK. · MitID verified.',
+      ? 'Læger med dermatologisk speciallægeuddannelse vurderer akne, eksem, psoriasis og hudforandringer online – svar inden for 48 timer. 298 kr. MitID-verificeret.'
+      : 'Doctors with specialist training in dermatology assess acne, eczema, psoriasis and skin changes online – answer within 48 hours. DKK 298. MitID verified.',
     keywords: isDa 
       ? 'online hudlæge, teledermatologi, hudlæge online, akne behandling, eksem behandling, psoriasis behandling, hudkræft tjek, modermærker, online recept'
       : 'online dermatologist, teledermatology, acne treatment, eczema treatment, psoriasis treatment, skin cancer check, online prescription',

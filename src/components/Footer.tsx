@@ -58,7 +58,7 @@ export default function Footer({ lang }: FooterProps) {
               <img src="/SKIND LOGO.svg" alt="SKIND" width={108} height={36} className="block h-[34px] w-[102px] lg:h-9 lg:w-[108px]" />
             </Link>
             <p className="text-[17px] leading-normal text-on-ink-muted">
-              {isDa ? 'Danmarks hurtigste hudklinik' : "Denmark's fastest dermatological clinic"}
+              {isDa ? 'Få en dermatologisk vurdering online inden for 48 timer.' : 'Get a dermatological assessment online within 48 hours.'}
             </p>
             <div className="flex gap-2.5">
               {socials.map(({ href, label, Icon }) => (

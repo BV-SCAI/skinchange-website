@@ -51,7 +51,11 @@ export default function Stats({ lang }: StatsProps) {
           <span className={numberClass}>
             <CountUp value={2} lang={lang} />
           </span>
-          <span className={labelClass}>{isDa ? 'Certificerede læger' : 'Certified doctors'}</span>
+          {/* "speciallægeuddannelse" is wider than the card on phones. The invisible soft hyphen (­) lets it
+              break as "speciallæge-uddannelse" only when it does not fit; the visible text is unchanged. */}
+          <span className={labelClass}>
+            {isDa ? 'Læger med dermatologisk speciallæge­uddannelse' : 'Doctors with specialist training in dermatology'}
+          </span>
         </div>
         <a
           href={TRUSTPILOT.url[lang]}

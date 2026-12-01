@@ -15,9 +15,9 @@ export const translations = {
       cta: 'Hent appen',
     },
     hero: {
-      title: 'Online Hudlæge\nDiagnose, behandlingsplan og recept inden for 48 timer',
-      subtitle: 'Danmarks hurtigste hudklinik',
-      description: 'Dine fotos analyseres af læger med dansk autorisation',
+      title: 'Online dermatologisk vurdering\nDiagnose, behandlingsplan og evt. recept inden for 48 timer',
+      subtitle: 'Få en dermatologisk vurdering online inden for 48 timer.',
+      description: 'Dine fotos analyseres af læger med speciallægeuddannelse inden for dermatologi, anerkendt i Danmark eller i et andet EU/EØS-land.',
       cta: 'Hent Appen',
       mitid: 'MitID Verificeret',
       price: '298 DKK',
@@ -26,7 +26,7 @@ export const translations = {
     stats: {
       cases: 'Behandlede sager',
       time: 'Timers diagnose',
-      doctors: 'Certificerede læger',
+      doctors: 'Læger med dermatologisk speciallægeuddannelse',
       rating: 'Patienttilfredshed',
     },
     features: {
@@ -38,11 +38,11 @@ export const translations = {
       },
       step2: {
         title: 'Besvar spørgsmål',
-        desc: 'Svar på spørgsmål om dit hudproblem for at hjælpe vores hudlæger med at stille den rigtige diagnose.',
+        desc: 'Svar på spørgsmål om dit hudproblem, så lægen får de relevante oplysninger til sin dermatologiske vurdering.',
       },
       step3: {
-        title: 'Efter betaling gennemgår vores hudlæger din sag',
-        desc: 'Du modtager normalt diagnose samt behandlingsplan inden 48 timer.',
+        title: 'Efter betaling gennemgår vores læger med dermatologisk speciallægeuddannelse din sag',
+        desc: 'Du modtager en dermatologisk vurdering, diagnose, relevant behandlingsplan og evt. recept – inden for 48 timer.',
       },
     },
     peter: {
@@ -99,7 +99,7 @@ William Nielsen Prisen`,
     },
     diseases: {
       title: 'Typiske hudproblemer vi behandler',
-      subtitle: 'Vores læger kan hjælpe med en bred vifte af hudsygdomme',
+      subtitle: 'Vores læger vurderer og behandler en bred vifte af hudsygdomme.',
       items: [
         { name: 'Hudkræft', desc: 'Mistanke om forandringer', slug: 'melanoma' },
         { name: 'Akne', desc: 'Uren hud og bumser', slug: 'acne' },
@@ -163,9 +163,9 @@ William Nielsen Prisen`,
       cta: 'Get the app',
     },
     hero: {
-      title: 'Online Dermatologist\nDiagnosis, treatment plan and prescription within 48 hours',
-      subtitle: 'Denmark\'s fastest dermatological clinic',
-      description: 'Your photos are analysed by doctors',
+      title: 'Online dermatological assessment\nDiagnosis, treatment plan and, if needed, a prescription within 48 hours',
+      subtitle: 'Get a dermatological assessment online within 48 hours.',
+      description: 'Your photos are assessed by doctors with specialist training in dermatology, recognised in Denmark or another EU/EEA country.',
       cta: 'Get the App',
       mitid: 'MitID Verified',
       price: '298 DKK',
@@ -174,7 +174,7 @@ William Nielsen Prisen`,
     stats: {
       cases: 'Cases handled',
       time: 'Hour diagnosis',
-      doctors: 'Certified doctors',
+      doctors: 'Doctors with specialist training in dermatology',
       rating: 'Patient satisfaction',
     },
     features: {
@@ -186,11 +186,11 @@ William Nielsen Prisen`,
       },
       step2: {
         title: 'Answer questions',
-        desc: 'Answer questions about your skin problem to help our dermatologists make the right diagnosis.',
+        desc: 'Answer questions about your skin problem so the doctor has the relevant information for their dermatological assessment.',
       },
       step3: {
-        title: 'After payment our dermatologists review your case',
-        desc: 'You usually receive diagnosis and treatment plan within 48 hours.',
+        title: 'After payment, our doctors with specialist training in dermatology review your case',
+        desc: 'You receive a dermatological assessment, diagnosis, relevant treatment plan and, if needed, a prescription – within 48 hours.',
       },
     },
     peter: {
@@ -247,7 +247,7 @@ William Nielsen Prize`,
     },
     diseases: {
       title: 'Typical skin problems we treat',
-      subtitle: 'Our doctors can help with a wide range of skin conditions',
+      subtitle: 'Our doctors assess and treat a wide range of skin conditions.',
       items: [
         { name: 'Skin Cancer', desc: 'Suspicious changes', slug: 'melanoma' },
         { name: 'Acne', desc: 'Blemishes and pimples', slug: 'acne' },

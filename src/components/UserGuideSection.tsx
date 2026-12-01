@@ -44,7 +44,7 @@ const STEPS: Record<Language, Step[]> = {
     },
     {
       title: 'Få svar fra hudlægen',
-      text: 'Du får normalt svar inden for 48 timer med en vurdering og en behandlingsplan direkte i appen.',
+      text: 'Du får en lægefaglig vurdering, relevant behandlingsplan og evt. recept direkte i appen inden for 48 timer.',
     },
   ],
   en: [
@@ -74,7 +74,7 @@ const STEPS: Record<Language, Step[]> = {
     },
     {
       title: "Get your dermatologist's answer",
-      text: 'You normally receive an answer within 48 hours, with an assessment and a treatment plan, right in the app.',
+      text: 'You receive a medical assessment, relevant treatment plan and, if needed, a prescription directly in the app within 48 hours.',
     },
   ],
 };

@@ -44,7 +44,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'Hvor hurtigt får jeg svar?',
-          answer: "Du får normalt svar inden for 48 timer, efter du har indsendt din sag. Tager det længere, kontakter vi dig. Du får besked i appen, så snart lægen har gennemgået din sag."
+          answer: "Vi bestræber os på at besvare din sag inden for 48 timer. I mange tilfælde får du svar tidligere. Tager det længere, kontakter vi dig. Du får besked i appen, så snart lægen har gennemgået din sag."
         },
         {
           question: 'Hvilke hudproblemer kan I hjælpe med?',
@@ -56,7 +56,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'Hvad kan en vurdering ud fra billeder ikke?',
-          answer: 'En vurdering ud fra billeder kan ikke udelukke hudkræft. Ser lægen noget, der kræver nærmere undersøgelse, får du besked om at blive undersøgt fysisk — og vi hjælper dig videre. En mistænkelig plet skal ses med dermatoskop, og er der tvivl, skal den fjernes og undersøges i mikroskop.'
+          answer: 'En digital vurdering kan hjælpe med mange hudproblemer, men kan ikke i alle tilfælde erstatte en fysisk undersøgelse. Ved mistanke om hudkræft eller andre forandringer, der kræver fysisk vurdering, skal du følge lægens anbefaling om videre undersøgelse.'
         },
         {
           question: 'Hvornår skal jeg ikke bruge SKIND?',
@@ -72,7 +72,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'Hvem er lægerne bag SKIND?',
-          answer: 'Din sag vurderes som udgangspunkt af to læger med dansk autorisation fra Styrelsen for Patientsikkerhed. De har selvstændigt sundhedsfagligt ansvar efter autorisationsloven og er underlagt tavshedspligt efter sundhedsloven. En ansvarlig læge er udpeget og gennemgår regelmæssigt sagerne. Alle vurderinger foretages af mennesker — ikke af en algoritme.'
+          answer: 'Din sag vurderes af to læger med speciallægeuddannelse inden for dermatologi, anerkendt i Danmark eller i et andet EU/EØS-land. Lægerne har dansk autorisation og tilladelse til selvstændigt virke. De har selvstændigt sundhedsfagligt ansvar efter autorisationsloven og er underlagt tavshedspligt efter sundhedsloven. En ansvarlig læge er udpeget og gennemgår regelmæssigt sagerne. Alle vurderinger foretages af mennesker — ikke af en algoritme.'
         },
         {
           question: 'Kan I udskrive recept, og hvordan får jeg medicinen?',
@@ -90,7 +90,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'How quickly do I get a response?',
-          answer: "You normally receive an answer within 48 hours of submitting your case. If it takes longer, we will contact you. You will be notified in the app as soon as the doctor has reviewed your case."
+          answer: "We aim to respond to your case within 48 hours. In many cases you will receive an answer sooner. If it takes longer, we will contact you. You will be notified in the app as soon as the doctor has reviewed your case."
         },
         {
           question: 'What skin problems can you help with?',
@@ -102,7 +102,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'What can a photo assessment not do?',
-          answer: 'An assessment based on photos cannot rule out skin cancer. If the dermatologist sees anything that needs closer examination, you will be told to be seen in person, and we will help you get there. A suspicious spot needs examination with a dermatoscope and, if there is any doubt, removal for laboratory analysis.'
+          answer: "A digital assessment can help with many skin problems, but cannot in all cases replace a physical examination. If skin cancer is suspected, or if there are other changes that require a physical assessment, you should follow the doctor's recommendation for further examination."
         },
         {
           question: 'When should I not use SKIND?',
@@ -118,7 +118,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'Who are the doctors behind SKIND?',
-          answer: 'Your case is assessed, as a rule, by two doctors with Danish authorisation from the Danish Patient Safety Authority. They carry independent professional responsibility under the Danish Authorisation Act and are bound by medical confidentiality under the Danish Health Act. A responsible physician is appointed and reviews cases regularly. Every assessment is made by a human, not an algorithm.'
+          answer: 'Your case is assessed by two doctors with specialist training in dermatology, recognised in Denmark or another EU/EEA country. The doctors hold Danish authorisation and permission to practise independently. They carry independent professional responsibility under the Danish Authorisation Act and are bound by medical confidentiality under the Danish Health Act. A responsible physician is appointed and reviews cases regularly. Every assessment is made by a human, not an algorithm.'
         },
         {
           question: 'Can you issue prescriptions, and how do I collect the medicine?',

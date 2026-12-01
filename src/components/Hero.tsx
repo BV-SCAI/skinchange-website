@@ -80,11 +80,11 @@ export default function Hero({ lang }: HeroProps) {
           <div className="mt-[22px] flex animate-fokus flex-wrap gap-x-[18px] gap-y-2 [animation-delay:340ms] lg:mt-9 lg:gap-x-7">
             <span className="flex items-center gap-1.5 whitespace-nowrap text-sm font-medium text-body lg:gap-2 lg:text-[15px]">
               <LockIcon size={18} strokeWidth={1.8} className="h-4 w-4 text-brand lg:h-[18px] lg:w-[18px]" />
-              {isDa ? 'Sikker & krypteret' : 'Secure & encrypted'}
+              {isDa ? 'Sikker og krypteret behandling af din sag' : 'Secure and encrypted handling of your case'}
             </span>
             <span className="flex items-center gap-1.5 whitespace-nowrap text-sm font-medium text-body lg:gap-2 lg:text-[15px]">
               <ClockIcon size={18} strokeWidth={1.8} className="h-4 w-4 text-brand lg:h-[18px] lg:w-[18px]" />
-              {isDa ? 'Normalt svar inden 48 timer' : 'Usually an answer within 48 hours'}
+              {isDa ? 'Svar inden for 48 timer' : 'Answer within 48 hours'}
             </span>
           </div>
         </div>
