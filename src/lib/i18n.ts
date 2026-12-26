@@ -46,7 +46,7 @@ export const translations = {
       },
     },
     peter: {
-      title: 'Mød vores førende hudlæge',
+      title: 'Mød vores ansvarlige læge',
       name: 'Peter Bjerring',
       role: 'Ansvarlig Læge',
       description: 'Ekspert i dermatologi, laserbehandlinger og hudkræft. Adjungeret professor, Aalborg Universitet. 300+ publikationer, 500+ internationale foredrag.',
@@ -194,7 +194,7 @@ William Nielsen Prisen`,
       },
     },
     peter: {
-      title: 'Meet our leading dermatologist',
+      title: 'Meet our responsible doctor',
       name: 'Peter Bjerring',
       role: 'Ansvarlig Læge',
       description: 'Expert in dermatology, laser treatments and skin cancer. Adjunct professor, Aalborg University. 300+ publications, 500+ international lectures.',

@@ -427,8 +427,8 @@ export default function SeborrheicDermatitisPage({ params: { lang } }: PageProps
             </h3>
             <p>
               {isDa
-                ? 'Er du i tvivl om dit udslæt? Upload billeder via SKIND-appen og modtag en personlig vurdering fra en certificeret hudlæge — uden ventetid.'
-                : 'Not sure about your rash? Upload photos via the SKIND app and receive a personal assessment from a certified dermatologist — no waiting list.'}
+                ? 'Er du i tvivl om dit udslæt? Upload billeder via SKIND-appen og modtag en personlig vurdering fra en læge med speciallægeuddannelse i dermatologi — uden ventetid.'
+                : 'Not sure about your rash? Upload photos via the SKIND app and receive a personal assessment from a doctor with specialist training in dermatology — no waiting list.'}
             </p>
             <div className="article-cta-actions">
               <Link

@@ -50,8 +50,8 @@ export default function HomePage({ params: { lang } }: PageProps) {
     description: isDa 
       ? 'Professionel diagnose af hudsygdomme, normalt inden 48 timer'
       : 'Professional diagnosis of skin conditions, usually within 48 hours',
-    price: isDa ? '298' : '40',
-    priceCurrency: isDa ? 'DKK' : 'EUR',
+    price: '298',
+    priceCurrency: 'DKK',
     availability: 'https://schema.org/InStock',
     offeredBy: {
       '@type': 'MedicalOrganization',

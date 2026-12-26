@@ -548,8 +548,8 @@ export default function PsoriasisPage({ params: { lang } }: PageProps) {
             </h3>
             <p>
               {isDa
-                ? 'Hvis du oplever vedvarende hudforandringer, der kunne være psoriasis, kan du få en personlig vurdering fra en certificeret hudlæge via SKIND-appen — uden ventetid.'
-                : 'If you are experiencing persistent skin changes that could be psoriasis, you can get a personal assessment from a certified dermatologist via the SKIND app — no waiting list.'}
+                ? 'Hvis du oplever vedvarende hudforandringer, der kunne være psoriasis, kan du få en personlig vurdering fra en læge med speciallægeuddannelse i dermatologi via SKIND-appen — uden ventetid.'
+                : 'If you are experiencing persistent skin changes that could be psoriasis, you can get a personal assessment from a doctor with specialist training in dermatology via the SKIND app — no waiting list.'}
             </p>
             <div className="article-cta-actions">
               <Link

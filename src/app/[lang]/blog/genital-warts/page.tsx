@@ -469,8 +469,8 @@ export default function GenitalWartsPage({ params: { lang } }: PageProps) {
             </p>
             <p>
               {isDa
-                ? 'Er du i tvivl om, hvad du ser, og hvor hurtigt det skal ses, kan du uploade billeder via SKIND-appen og få en vurdering fra en certificeret læge – diskret og uden ventetid.'
-                : 'If you are unsure what you are looking at, and how quickly it needs to be seen, you can upload photos via the SKIND app and get an assessment from a certified doctor — discreetly and without a waiting list.'}
+                ? 'Er du i tvivl om, hvad du ser, og hvor hurtigt det skal ses, kan du uploade billeder via SKIND-appen og få en vurdering fra en læge med speciallægeuddannelse i dermatologi – diskret og uden ventetid.'
+                : 'If you are unsure what you are looking at, and how quickly it needs to be seen, you can upload photos via the SKIND app and get an assessment from a doctor with specialist training in dermatology — discreetly and without a waiting list.'}
             </p>
             <div className="article-cta-actions">
               <Link

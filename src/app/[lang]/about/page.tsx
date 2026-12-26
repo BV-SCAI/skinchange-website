@@ -59,7 +59,7 @@ export default function AboutPage({ params: { lang } }: PageProps) {
           />
           <div data-reveal className="flex flex-col items-start gap-3 self-stretch lg:col-span-6 lg:col-start-7 lg:gap-[18px] lg:self-end lg:pb-2">
             <span className="text-xs font-semibold uppercase tracking-[0.08em] text-brand lg:text-[13px]">
-              {isDa ? 'Mød vores førende hudlæge' : 'Meet our leading dermatologist'}
+              {isDa ? 'Mød vores ansvarlige læge' : 'Meet our responsible doctor'}
             </span>
             <h2 id="a-peter" className="font-display text-[40px] font-bold leading-none tracking-[-0.04em] lg:text-[72px] lg:leading-[0.95] lg:tracking-[-0.045em]">
               Peter Bjerring
@@ -124,8 +124,8 @@ export default function AboutPage({ params: { lang } }: PageProps) {
             </h2>
             <p className="text-[17px] leading-[1.6] text-body lg:text-[19px]">
               {isDa
-                ? 'Vi tror på, at alle fortjener adgang til kvalitetsbehandling af hudsygdomme. Gennem vores platform tilbyder vi hurtig, sikker og professionel hjælp fra certificerede hudlæger.'
-                : 'We believe everyone deserves access to quality treatment for skin diseases. Through our platform, we offer fast, secure, and professional help from certified dermatologists.'}
+                ? 'Vi tror på, at alle fortjener adgang til kvalitetsbehandling af hudsygdomme. Gennem vores platform tilbyder vi hurtig, sikker og professionel hjælp fra læger med speciallægeuddannelse i dermatologi.'
+                : 'We believe everyone deserves access to quality treatment for skin diseases. Through our platform, we offer fast, secure, and professional help from doctors with specialist training in dermatology.'}
             </p>
           </div>
         </div>

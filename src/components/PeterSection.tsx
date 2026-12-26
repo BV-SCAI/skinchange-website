@@ -36,7 +36,7 @@ export default function PeterSection({ lang }: PeterSectionProps) {
           />
           <div className="flex flex-col items-start gap-3.5 lg:px-2">
             <span className="text-xs font-semibold uppercase tracking-[0.08em] text-brand lg:text-[13px]">
-              {isDa ? 'Mød vores førende hudlæge' : 'Meet our leading dermatologist'}
+              {isDa ? 'Mød vores ansvarlige læge' : 'Meet our responsible doctor'}
             </span>
             <h2 className="font-display text-[34px] font-bold leading-[1.02] tracking-[-0.035em] lg:text-5xl">Peter Bjerring</h2>
             <p className="text-base leading-[1.6] text-body lg:max-w-[560px] lg:text-lg">{shortText}</p>

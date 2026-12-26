@@ -465,8 +465,8 @@ export default function UrticariaHivesPage({ params: { lang } }: PageProps) {
             </h3>
             <p>
               {isDa
-                ? 'Ved hævelse i svælget, vejrtrækningsbesvær eller svimmelhed skal du ringe 112 – det kan ikke vurderes på et billede. Ved almindelig nældefeber kan du uploade billeder af din hud via SKIND-appen og modtage en personlig vurdering og behandlingsplan fra en certificeret hudlæge – uden ventetid på sygehus.'
-                : 'If you have throat swelling, breathing difficulty or dizziness, call 112 — that cannot be assessed from a photo. For ordinary hives, upload photos of your skin via the SKIND app and receive a personal assessment and treatment plan from a certified dermatologist — no hospital waiting list.'}
+                ? 'Ved hævelse i svælget, vejrtrækningsbesvær eller svimmelhed skal du ringe 112 – det kan ikke vurderes på et billede. Ved almindelig nældefeber kan du uploade billeder af din hud via SKIND-appen og modtage en personlig vurdering og behandlingsplan fra en læge med speciallægeuddannelse i dermatologi – uden ventetid på sygehus.'
+                : 'If you have throat swelling, breathing difficulty or dizziness, call 112 — that cannot be assessed from a photo. For ordinary hives, upload photos of your skin via the SKIND app and receive a personal assessment and treatment plan from a doctor with specialist training in dermatology — no hospital waiting list.'}
             </p>
             <div className="article-cta-actions">
               <Link

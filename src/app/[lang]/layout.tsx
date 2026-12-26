@@ -109,7 +109,7 @@ const structuredData = {
         "width": 675,
         "height": 225
       },
-      "description": "Danmarks førende online hudklinik. Få en diagnose, normalt inden 48 timer.",
+      "description": "Online hudklinik. Få en diagnose, normalt inden 48 timer.",
       "medicalSpecialty": "Dermatology",
       "address": {
         "@type": "PostalAddress",
@@ -164,7 +164,7 @@ const structuredData = {
       "primaryImageOfPage": {
         "@id": "https://www.skinchange.dk/og-image.jpg"
       },
-      "description": "Danmarks førende online hudklinik. Få en diagnose, normalt inden 48 timer."
+      "description": "Online hudklinik. Få en diagnose, normalt inden 48 timer."
     },
     {
       "@type": "Service",
