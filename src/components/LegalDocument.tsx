@@ -169,6 +169,15 @@ const components: Components = {
       className="mt-4 rounded-[20px] bg-brand-tint px-5 py-4 text-ink lg:mt-5 lg:rounded-[22px] lg:px-6 lg:py-5 [&>:first-child]:mt-0"
     />
   ),
+  table: (props) => (
+    <div className="mt-4 overflow-x-auto rounded-[16px] border border-line bg-white lg:mt-5">
+      <table {...withoutNode(props)} className="w-full border-collapse text-left text-[14px] leading-[1.5] hyphens-auto lg:text-base lg:hyphens-none" />
+    </div>
+  ),
+  th: (props) => (
+    <th {...withoutNode(props)} className="border-b border-line bg-paper px-2.5 py-2.5 text-[13px] font-semibold text-muted lg:px-4 lg:text-[14px]" />
+  ),
+  td: (props) => <td {...withoutNode(props)} className="border-t border-line-soft px-2.5 py-3 align-top lg:px-4" />,
   hr: (props) => <hr {...withoutNode(props)} className="my-8 border-line-strong lg:my-10" />,
 };
 
@@ -234,20 +243,31 @@ function SectionBody({ markdown }: { markdown: string }) {
   );
 }
 
-// "**Label:** text" paragraphs of a subsection card become a label/text grid.
+// The "**Label:** text" paragraphs that open a subsection card become a label/text grid; any text after them follows as prose.
 const LABELLED_PARAGRAPH = /^\*\*([^*]+?):\*\*\s+([\s\S]+)$/;
 
 function CardBody({ markdown }: { markdown: string }) {
-  const rows = markdown
+  const paragraphs = markdown
     .split(/\n\s*\n/)
     .map((paragraph) => paragraph.trim())
-    .filter(Boolean)
-    .map((paragraph) => LABELLED_PARAGRAPH.exec(paragraph));
-  if (rows.length === 0 || rows.some((row) => row === null)) return <SectionBody markdown={markdown} />;
+    .filter(Boolean);
+  const rows: RegExpExecArray[] = [];
+  for (const paragraph of paragraphs) {
+    const row = LABELLED_PARAGRAPH.exec(paragraph);
+    if (!row) break;
+    rows.push(row);
+  }
+  const rest = paragraphs.slice(rows.length).join('\n\n');
+  const prose = rest && (
+    <div className="pb-3">
+      <SectionBody markdown={rest} />
+    </div>
+  );
+  if (rows.length === 0) return prose || null;
 
-  return (
+  const grid = (
     <dl className="text-[15px] leading-[1.6] lg:text-base lg:leading-[1.65]">
-      {(rows as RegExpExecArray[]).map((row) => (
+      {rows.map((row) => (
         <div
           key={row[1]}
           className="border-t border-line-soft py-3 first:border-t-0 lg:grid lg:grid-cols-[140px_minmax(0,1fr)] lg:gap-x-5 lg:py-3.5"
@@ -259,6 +279,12 @@ function CardBody({ markdown }: { markdown: string }) {
         </div>
       ))}
     </dl>
+  );
+  return (
+    <>
+      {grid}
+      {prose && <div className="border-t border-line-soft pt-3 lg:pt-3.5">{prose}</div>}
+    </>
   );
 }
 
