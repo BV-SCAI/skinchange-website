@@ -192,7 +192,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'Hvor længe gemmer I mine billeder og oplysninger?',
-          answer: 'Din patientjournal — billeder, symptombeskrivelser og lægens vurdering — opbevares i mindst 10 år fra seneste optegnelse, som journalføringsbekendtgørelsen kræver. Pligten gælder også, hvis du sletter din konto. Betalingsoplysninger gemmes i 5 år efter regnskabsårets udløb efter bogføringsloven, supportkorrespondance i op til 3 år og tekniske brugsdata i op til 12 måneder. Se privatlivspolitikken for detaljerne.'
+          answer: 'Din patientjournal — billeder, symptombeskrivelser og lægens vurdering — opbevares i mindst 10 år fra seneste optegnelse, som journalføringsbekendtgørelsen kræver. Pligten gælder også, hvis du sletter din konto. Betalingsoplysninger gemmes i 5 år efter regnskabsårets udløb efter bogføringsloven, supportkorrespondance i op til 3 år, statistik om brugen af appen i op til 14 måneder og tekniske logs og fejlrapporter i op til 90 dage. Se privatlivspolitikken for detaljerne.'
         }
       ],
       en: [
@@ -202,7 +202,7 @@ export const faqCategories: FaqCategory[] = [
         },
         {
           question: 'How long do you keep my photos and information?',
-          answer: 'Your patient record — photos, symptom descriptions and the dermatologist\'s assessment — is kept for at least 10 years from the most recent entry, as required by the Danish Patient Records Order. That duty applies even if you delete your account. Payment data is kept for 5 years after the end of the financial year under the Danish Bookkeeping Act, support correspondence for up to 3 years, and technical usage data for up to 12 months. See the privacy policy for details.'
+          answer: 'Your patient record — photos, symptom descriptions and the dermatologist\'s assessment — is kept for at least 10 years from the most recent entry, as required by the Danish Patient Records Order. That duty applies even if you delete your account. Payment data is kept for 5 years after the end of the financial year under the Danish Bookkeeping Act, support correspondence for up to 3 years, statistics on how the app is used for up to 14 months, and technical logs and error reports for up to 90 days. See the privacy policy for details.'
         }
       ]
     }

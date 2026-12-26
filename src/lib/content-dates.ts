@@ -27,7 +27,8 @@
 //                        cannot be assessed (user guide, FAQ "Hvornår betaler jeg?", price and no-diagnosis answers)
 //   2026-11-24           CEO's FAQ texts (Trello): price and no-diagnosis answers, English pricing questions, home FAQ schema
 //                        price and response time; "most cases within 24 hours" removed everywhere
-//   2026-12-26           new privacy policy and terms & conditions (Danish and English)
+//   2026-12-26           new privacy policy and terms & conditions (Danish and English); FAQ retention periods for app
+//                        statistics and technical logs (privacy-security)
 export const contentDates: Record<string, string> = {
   '': '2026-11-24',
   '/about': '2026-09-30',
@@ -35,7 +36,7 @@ export const contentDates: Record<string, string> = {
   '/faq': '2026-11-23',
   '/faq/how-it-works': '2026-11-24',
   '/faq/pricing': '2026-11-24',
-  '/faq/privacy-security': '2026-08-02',
+  '/faq/privacy-security': '2026-12-26',
   '/faq/app': '2026-08-02',
   '/faq/contact': '2026-08-02',
   '/faq/diseases': '2026-08-02',
